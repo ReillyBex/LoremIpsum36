@@ -1004,10 +1004,10 @@
 		(uuid "1aaebb74-2954-412f-88a9-48e35cf4a677")
 	)
 	(junction
-		(at 213.36 96.52)
+		(at 111.76 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1fc50746-32b1-4e5c-9471-a965f1124d6c")
+		(uuid "1d534843-c823-468f-a6f2-9a220f20c5a5")
 	)
 	(junction
 		(at 233.68 21.59)
@@ -1016,16 +1016,16 @@
 		(uuid "20d55cc9-8f3f-4c32-bbbc-6562c668a320")
 	)
 	(junction
+		(at 93.98 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2259645f-b5c5-4afb-be06-ddd3ae081670")
+	)
+	(junction
 		(at 182.88 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "246204e5-1f6f-4ee7-bf1e-1db8e614804a")
-	)
-	(junction
-		(at 238.76 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "261a6ad4-1945-4a34-a536-3cc795d91adc")
 	)
 	(junction
 		(at 119.38 41.91)
@@ -1052,6 +1052,18 @@
 		(uuid "38e4815d-6acc-4597-b46e-da7d9571637f")
 	)
 	(junction
+		(at 251.46 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b44b9e1-c10e-4203-b18b-d9dc83c751af")
+	)
+	(junction
+		(at 238.76 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f074065-f90e-46e4-9610-c9b5de432624")
+	)
+	(junction
 		(at 200.66 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1070,10 +1082,10 @@
 		(uuid "46419d91-fc5b-42ba-95ff-de41ce0809e2")
 	)
 	(junction
-		(at 238.76 54.61)
+		(at 213.36 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4c64b324-16ab-4294-a40b-1e51a814aa77")
+		(uuid "48b0059b-c80c-4d1a-9ff2-81dfe454f0a6")
 	)
 	(junction
 		(at 124.46 54.61)
@@ -1112,16 +1124,16 @@
 		(uuid "61c4a878-82da-475b-a2fa-e192dc23b2a8")
 	)
 	(junction
-		(at 238.76 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "622e0181-35be-4e36-bba3-290718743eca")
-	)
-	(junction
 		(at 226.06 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63fedecd-ea06-48a4-94cd-ed7b199ca7ce")
+	)
+	(junction
+		(at 111.76 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6484f041-95d8-411d-988f-c8b1344d1215")
 	)
 	(junction
 		(at 195.58 21.59)
@@ -1178,6 +1190,12 @@
 		(uuid "83821aaf-079c-4a71-875a-9ae0b0728748")
 	)
 	(junction
+		(at 238.76 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8508f896-1d3d-4ef1-bdfe-1300e8d92832")
+	)
+	(junction
 		(at 208.28 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1214,6 +1232,12 @@
 		(uuid "8d37cdf3-1b41-4cce-bd09-fbee18569f81")
 	)
 	(junction
+		(at 251.46 54.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9457a7db-bc43-493f-b227-cb0aa9060df3")
+	)
+	(junction
 		(at 220.98 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1224,6 +1248,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9875cbf2-37be-4878-b3ed-e7925269f73c")
+	)
+	(junction
+		(at 93.98 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0417199-c2bd-49ac-9d0b-1da1401c2ba7")
 	)
 	(junction
 		(at 187.96 73.66)
@@ -1262,6 +1292,12 @@
 		(uuid "bbe8b199-d020-467e-a662-34e3dd178a11")
 	)
 	(junction
+		(at 246.38 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bcae5aa2-d334-4a39-b266-68fcc58ed5cd")
+	)
+	(junction
 		(at 144.78 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1298,6 +1334,12 @@
 		(uuid "cf712e74-e924-4316-904e-afecc93bcfb6")
 	)
 	(junction
+		(at 238.76 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d761ab8b-968f-4c6b-a7a6-a550ef804539")
+	)
+	(junction
 		(at 162.56 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1310,16 +1352,34 @@
 		(uuid "e62b473b-8600-4335-981c-b931604c3341")
 	)
 	(junction
+		(at 111.76 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e929f8c6-eff6-43cc-9d07-05932a9a99f6")
+	)
+	(junction
 		(at 200.66 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed252bcd-0e7b-4578-9ba4-3629841db06b")
 	)
 	(junction
+		(at 246.38 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef8e49e3-dba5-4d2f-9221-9f25871534ab")
+	)
+	(junction
 		(at 132.08 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f3252596-06ae-4eb8-bf99-41f11d223705")
+	)
+	(junction
+		(at 251.46 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f7ad4b11-fc32-474e-9118-4570ff1ca4be")
 	)
 	(wire
 		(pts
@@ -1423,6 +1483,26 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 73.66) (xy 111.76 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "130e6dd8-236a-4c89-bf6c-744c80911b9a")
+	)
+	(wire
+		(pts
+			(xy 99.06 34.29) (xy 111.76 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "137f51dc-46c3-4694-a3e3-18256e4305d7")
+	)
+	(wire
+		(pts
 			(xy 119.38 41.91) (xy 119.38 60.96)
 		)
 		(stroke
@@ -1453,6 +1533,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 10.16) (xy 93.98 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2267d6d6-7881-40ec-bd21-972c907841b3")
+	)
+	(wire
+		(pts
 			(xy 187.96 73.66) (xy 200.66 73.66)
 		)
 		(stroke
@@ -1473,6 +1563,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 41.91) (xy 93.98 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "297fee1f-7113-45ba-b09e-65c76a8c5fe9")
+	)
+	(wire
+		(pts
 			(xy 137.16 34.29) (xy 149.86 34.29)
 		)
 		(stroke
@@ -1480,6 +1580,16 @@
 			(type default)
 		)
 		(uuid "3404ffaf-7804-419f-9ee3-bdc2cd025090")
+	)
+	(wire
+		(pts
+			(xy 99.06 54.61) (xy 111.76 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35fb63aa-6e15-4c7b-99f7-982537149c4b")
 	)
 	(wire
 		(pts
@@ -1493,13 +1603,23 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 73.66) (xy 248.92 73.66)
+			(xy 238.76 73.66) (xy 251.46 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "467cf7a7-a203-4e43-bff7-20e06c835a58")
+	)
+	(wire
+		(pts
+			(xy 93.98 21.59) (xy 93.98 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a3d9e32-9f48-4a50-ad72-e21d10051988")
 	)
 	(wire
 		(pts
@@ -1533,7 +1653,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 54.61) (xy 248.92 54.61)
+			(xy 238.76 54.61) (xy 251.46 54.61)
 		)
 		(stroke
 			(width 0)
@@ -1550,6 +1670,16 @@
 			(type default)
 		)
 		(uuid "4efc4e48-236f-4ae4-b776-90394f21f160")
+	)
+	(wire
+		(pts
+			(xy 251.46 34.29) (xy 275.59 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5146160b-7b6b-4d32-8297-51db782434f1")
 	)
 	(wire
 		(pts
@@ -1613,6 +1743,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 10.16) (xy 246.38 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c24e31a-dc13-4308-9036-0ce7c0ffc56c")
+	)
+	(wire
+		(pts
 			(xy 233.68 10.16) (xy 233.68 21.59)
 		)
 		(stroke
@@ -1633,7 +1773,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 34.29) (xy 248.92 34.29)
+			(xy 238.76 34.29) (xy 251.46 34.29)
 		)
 		(stroke
 			(width 0)
@@ -1660,6 +1800,16 @@
 			(type default)
 		)
 		(uuid "75d48780-5e30-48ee-be24-948a07ed76a1")
+	)
+	(wire
+		(pts
+			(xy 251.46 73.66) (xy 275.59 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b734464-f33a-434e-8ef2-4f126ae537ea")
 	)
 	(wire
 		(pts
@@ -1773,6 +1923,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 54.61) (xy 275.59 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99a02d35-5d12-4ed0-8e54-e3f9d87e0d47")
+	)
+	(wire
+		(pts
 			(xy 106.68 21.59) (xy 106.68 41.91)
 		)
 		(stroke
@@ -1833,6 +1993,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 41.91) (xy 246.38 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17ba97f-2155-4acf-8b99-c3716c080d8a")
+	)
+	(wire
+		(pts
 			(xy 149.86 73.66) (xy 162.56 73.66)
 		)
 		(stroke
@@ -1860,6 +2030,16 @@
 			(type default)
 		)
 		(uuid "bc472d9d-43c8-47da-a19e-125604bc3095")
+	)
+	(wire
+		(pts
+			(xy 246.38 21.59) (xy 246.38 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdc1850c-6ed2-4035-baec-fdb4004a7b5b")
 	)
 	(wire
 		(pts
@@ -2043,7 +2223,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 96.52) (xy 248.92 96.52)
+			(xy 213.36 96.52) (xy 275.59 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2053,7 +2233,7 @@
 	)
 	(global_label "ROW 1"
 		(shape input)
-		(at 248.92 34.29 0)
+		(at 275.59 34.29 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2063,7 +2243,7 @@
 		)
 		(uuid "01aa0b25-de9e-4a6b-8389-6a1681bc848f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 258.1342 34.29 0)
+			(at 284.8042 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2072,6 +2252,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "COL 11"
+		(shape input)
+		(at 25.4 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "01f56309-dcfa-4196-b9da-9df9167be814")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 15.3996 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -2147,9 +2351,33 @@
 			)
 		)
 	)
+	(global_label "COL 0"
+		(shape input)
+		(at 50.8 27.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3fb92add-aee1-4a98-b062-24384dbf69e6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.5909 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "ROW 4"
 		(shape input)
-		(at 248.92 96.52 0)
+		(at 275.59 96.52 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2159,7 +2387,7 @@
 		)
 		(uuid "5192db29-feba-482a-9c76-93df26f34db8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 258.1342 96.52 0)
+			(at 284.8042 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2411,6 +2639,30 @@
 			)
 		)
 	)
+	(global_label "COL 0"
+		(shape input)
+		(at 93.98 10.16 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "98e52a5a-a6a0-45c6-b297-2f19caa3ff38")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.98 1.3691 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "COL 10"
 		(shape input)
 		(at 38.1 50.8 270)
@@ -2437,7 +2689,7 @@
 	)
 	(global_label "ROW 3"
 		(shape input)
-		(at 248.92 73.66 0)
+		(at 275.59 73.66 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2447,7 +2699,7 @@
 		)
 		(uuid "b0080ad4-f0e4-4513-8ac4-47a10c79f5b6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 258.1342 73.66 0)
+			(at 284.8042 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2605,7 +2857,7 @@
 	)
 	(global_label "ROW 2"
 		(shape input)
-		(at 248.92 54.61 0)
+		(at 275.59 54.61 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2615,7 +2867,7 @@
 		)
 		(uuid "da2f8a0e-663e-40b4-9f0f-ef41384c9690")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 258.1342 54.61 0)
+			(at 284.8042 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2696,6 +2948,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "COL 11"
+		(shape input)
+		(at 246.38 10.16 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fa27130c-5392-4e3c-bf6f-c4b68ba6c750")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.38 0.1596 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -2798,6 +3074,166 @@
 			(project "LP36"
 				(path "/925be233-b501-40be-bc0b-93dcd2973930"
 					(reference "S2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
+		(at 248.92 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "06d6623d-e799-4531-a3c0-c49b0c114d74")
+		(property "Reference" "S40"
+			(at 248.92 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Keyswitch"
+			(at 248.92 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-xp-gateron_lp:SW_KS33_HS_KS-2P02B01-02_HS_1u"
+			(at 248.92 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdd111ce-4194-4dec-92ca-44836600d6ed")
+		)
+		(pin "2"
+			(uuid "36e07c8e-3f5b-4737-b1cb-055b2f754a49")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "S40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
+		(at 248.92 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b82622c-8c3b-4879-9206-6bb39125740a")
+		(property "Reference" "S41"
+			(at 248.92 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Keyswitch"
+			(at 248.92 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-xp-gateron_lp:SW_KS33_HS_KS-2P02B01-02_HS_1u"
+			(at 248.92 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd3f7f10-725a-4406-b956-a850c221b40f")
+		)
+		(pin "2"
+			(uuid "76394038-96fe-4e3b-9458-566cd869b888")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "S41")
 					(unit 1)
 				)
 			)
@@ -3117,7 +3553,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 88.9 34.29 0)
+		(at 44.45 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3128,7 +3564,7 @@
 		(fields_autoplaced yes)
 		(uuid "11f977c5-f507-43b4-a59e-492d8e2dd956")
 		(property "Reference" "H6"
-			(at 91.44 33.02 0)
+			(at 46.99 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3139,7 +3575,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 91.44 35.56 0)
+			(at 46.99 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3150,7 +3586,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 88.9 34.29 0)
+			(at 44.45 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3161,7 +3597,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 34.29 0)
+			(at 44.45 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3172,7 +3608,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 34.29 0)
+			(at 44.45 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4121,6 +4557,110 @@
 	)
 	(symbol
 		(lib_id "ScottoKeebs:Placeholder_Diode")
+		(at 99.06 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39f7feb9-05c0-41e7-a5be-1a7dcd21cd37")
+		(property "Reference" "D38"
+			(at 101.6 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Diode"
+			(at 101.6 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ScottoKeebs_Components:Diode_SOD-123"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 99.06 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d132c6e-32f1-4a40-ad65-e02dc8122230")
+		)
+		(pin "2"
+			(uuid "a85b24dc-6975-490b-9c88-1d98a06b2604")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "D38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Diode")
 		(at 162.56 69.85 90)
 		(unit 1)
 		(body_style 1)
@@ -4225,7 +4765,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 64.77 25.4 0)
+		(at 20.32 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4236,7 +4776,7 @@
 		(fields_autoplaced yes)
 		(uuid "3fbed039-21c4-4dd4-a72d-4545a31e8e82")
 		(property "Reference" "H1"
-			(at 67.31 24.13 0)
+			(at 22.86 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4247,7 +4787,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 67.31 26.67 0)
+			(at 22.86 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4258,7 +4798,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 64.77 25.4 0)
+			(at 20.32 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4269,7 +4809,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 25.4 0)
+			(at 20.32 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4280,7 +4820,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 25.4 0)
+			(at 20.32 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4814,6 +5354,190 @@
 			(project "LP36"
 				(path "/925be233-b501-40be-bc0b-93dcd2973930"
 					(reference "D31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Diode")
+		(at 251.46 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4f6707fd-806b-4475-b2d1-54a9b189a87b")
+		(property "Reference" "D40"
+			(at 254 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Diode"
+			(at 254 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ScottoKeebs_Components:Diode_SOD-123"
+			(at 251.46 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 251.46 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 251.46 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1689836-8449-4b78-8035-1ff80262ace1")
+		)
+		(pin "2"
+			(uuid "9e4da2d9-7d22-4e0d-8b8a-fd916e667321")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "D40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
+		(at 248.92 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51f7adf0-7400-480b-a184-b2245446c112")
+		(property "Reference" "S42"
+			(at 248.92 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Keyswitch"
+			(at 248.92 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-xp-gateron_lp:SW_KS33_HS_KS-2P02B01-02_HS_1u"
+			(at 248.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2dcd5fc2-e376-4f5e-a74c-5501dfcf7ab4")
+		)
+		(pin "2"
+			(uuid "cd774d38-d857-4d6c-949a-15f578edcf60")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "S42")
 					(unit 1)
 				)
 			)
@@ -5821,6 +6545,110 @@
 	)
 	(symbol
 		(lib_id "ScottoKeebs:Placeholder_Diode")
+		(at 99.06 69.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "69ad5d2d-00a8-45a1-87ef-0af3759ba302")
+		(property "Reference" "D39"
+			(at 101.6 68.58 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Diode"
+			(at 101.6 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ScottoKeebs_Components:Diode_SOD-123"
+			(at 99.06 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 99.06 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 99.06 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "73702708-13d6-4f25-bb02-4b0bd833e719")
+		)
+		(pin "2"
+			(uuid "9834ff81-5996-4708-8907-b17e2e5000ff")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "D39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Diode")
 		(at 187.96 92.71 90)
 		(unit 1)
 		(body_style 1)
@@ -6317,7 +7145,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 88.9 43.18 0)
+		(at 44.45 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6328,7 +7156,7 @@
 		(fields_autoplaced yes)
 		(uuid "757d6095-14d5-4a7b-9b08-ebe4042222d9")
 		(property "Reference" "H7"
-			(at 91.44 41.91 0)
+			(at 46.99 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6339,7 +7167,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 91.44 44.45 0)
+			(at 46.99 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6350,7 +7178,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 88.9 43.18 0)
+			(at 44.45 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6361,7 +7189,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 43.18 0)
+			(at 44.45 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6372,7 +7200,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 43.18 0)
+			(at 44.45 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6778,6 +7606,110 @@
 			(project "LP36"
 				(path "/925be233-b501-40be-bc0b-93dcd2973930"
 					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Diode")
+		(at 99.06 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90964712-5ba9-47a2-8ab1-06a386b5eeb2")
+		(property "Reference" "D37"
+			(at 101.6 29.21 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Diode"
+			(at 101.6 31.75 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ScottoKeebs_Components:Diode_SOD-123"
+			(at 99.06 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 99.06 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 99.06 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 99.06 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e80d93c3-beff-4481-b82b-ec2582225da4")
+		)
+		(pin "2"
+			(uuid "42345449-303a-45a2-bc24-f6b11549c12f")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -7552,6 +8484,110 @@
 		)
 	)
 	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Diode")
+		(at 251.46 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a2174c0d-c22b-46ac-9356-03330b7aa3e1")
+		(property "Reference" "D41"
+			(at 254 49.53 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Diode"
+			(at 254 52.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "ScottoKeebs_Components:Diode_SOD-123"
+			(at 251.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 251.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 251.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 251.46 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc470c47-29dd-4d15-803a-d9f21deb837f")
+		)
+		(pin "2"
+			(uuid "440314e3-d7af-4f6a-a2a8-5c2cf158e687")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "D41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
 		(at 185.42 63.5 0)
 		(unit 1)
@@ -7953,6 +8989,86 @@
 	)
 	(symbol
 		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
+		(at 96.52 24.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b38d43b7-3d99-476b-bb0e-681a64510a86")
+		(property "Reference" "S37"
+			(at 96.52 16.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Keyswitch"
+			(at 96.52 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-xp-gateron_lp:SW_KS33_HS_KS-2P02B01-02_HS_1u"
+			(at 96.52 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "021728ce-2e02-47c5-959b-087c1b0f7745")
+		)
+		(pin "2"
+			(uuid "49588cfc-aa0b-4318-a456-133ff85d13a9")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "S37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
 		(at 223.52 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -8217,7 +9333,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 88.9 25.4 0)
+		(at 44.45 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8228,7 +9344,7 @@
 		(fields_autoplaced yes)
 		(uuid "b8df1347-dfd6-47dc-9ebd-07d075f78495")
 		(property "Reference" "H5"
-			(at 91.44 24.13 0)
+			(at 46.99 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8239,7 +9355,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 91.44 26.67 0)
+			(at 46.99 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8250,7 +9366,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 88.9 25.4 0)
+			(at 44.45 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8261,7 +9377,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 25.4 0)
+			(at 44.45 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8272,7 +9388,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 25.4 0)
+			(at 44.45 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8996,8 +10112,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 88.9 52.07 0)
+		(lib_id "ScottoKeebs:Placeholder_Diode")
+		(at 251.46 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9006,31 +10122,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d3678d00-2ac4-4fe3-8af9-d75db3a5871c")
-		(property "Reference" "H8"
-			(at 91.44 50.8 0)
+		(uuid "d1f07daa-625d-450f-b3d4-cae2ff37e6f1")
+		(property "Reference" "D42"
+			(at 254 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 91.44 53.34 0)
+		(property "Value" "Diode"
+			(at 254 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 88.9 52.07 0)
+		(property "Footprint" "ScottoKeebs_Components:Diode_SOD-123"
+			(at 251.46 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9041,7 +10157,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 52.07 0)
+			(at 251.46 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9052,7 +10168,111 @@
 			)
 		)
 		(property "Description" ""
-			(at 88.9 52.07 0)
+			(at 251.46 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 251.46 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 251.46 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1e7cca38-599b-496b-bb57-a1c5daedd7ec")
+		)
+		(pin "2"
+			(uuid "cbdc5775-7b95-4a98-ad43-cc82634b0064")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "D42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 44.45 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d3678d00-2ac4-4fe3-8af9-d75db3a5871c")
+		(property "Reference" "H8"
+			(at 46.99 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 46.99 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
+			(at 44.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9281,6 +10501,86 @@
 	)
 	(symbol
 		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
+		(at 96.52 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dff8697c-205e-4097-9608-a34fd2497ce1")
+		(property "Reference" "S38"
+			(at 96.52 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Keyswitch"
+			(at 96.52 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-xp-gateron_lp:SW_KS33_HS_KS-2P02B01-02_HS_1u"
+			(at 96.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92aa91a9-0f09-4f93-9a97-6daa7a3a01f4")
+		)
+		(pin "2"
+			(uuid "d34d5dd7-e0de-4d9e-a52b-80f768aed7b9")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "S38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
 		(at 185.42 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -9354,6 +10654,86 @@
 			(project "LP36"
 				(path "/925be233-b501-40be-bc0b-93dcd2973930"
 					(reference "S16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:Placeholder_Keyswitch")
+		(at 96.52 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2a30700-7d1e-4e03-a223-f4f22fcc33ea")
+		(property "Reference" "S39"
+			(at 96.52 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Keyswitch"
+			(at 96.52 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-xp-gateron_lp:SW_KS33_HS_KS-2P02B01-02_HS_1u"
+			(at 96.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ffce2c71-579c-4ae9-86cd-7c3160feb3ed")
+		)
+		(pin "2"
+			(uuid "455566ae-8fce-426c-a166-4619dc3eebaa")
+		)
+		(instances
+			(project "LP36"
+				(path "/925be233-b501-40be-bc0b-93dcd2973930"
+					(reference "S39")
 					(unit 1)
 				)
 			)
@@ -9441,7 +10821,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 64.77 34.29 0)
+		(at 20.32 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9452,7 +10832,7 @@
 		(fields_autoplaced yes)
 		(uuid "e621ccd0-4a92-4124-a37e-fbb0ce3cbbc8")
 		(property "Reference" "H2"
-			(at 67.31 33.02 0)
+			(at 22.86 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9463,7 +10843,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 67.31 35.56 0)
+			(at 22.86 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9474,7 +10854,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 64.77 34.29 0)
+			(at 20.32 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9485,7 +10865,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 34.29 0)
+			(at 20.32 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9496,7 +10876,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 34.29 0)
+			(at 20.32 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9517,7 +10897,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 64.77 52.07 0)
+		(at 20.32 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9528,7 +10908,7 @@
 		(fields_autoplaced yes)
 		(uuid "e7128cf6-59bf-493e-8679-cc6c223e2942")
 		(property "Reference" "H4"
-			(at 67.31 50.8 0)
+			(at 22.86 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9539,7 +10919,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 67.31 53.34 0)
+			(at 22.86 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9550,7 +10930,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 64.77 52.07 0)
+			(at 20.32 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9561,7 +10941,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 52.07 0)
+			(at 20.32 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9572,7 +10952,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 52.07 0)
+			(at 20.32 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9920,7 +11300,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
-		(at 64.77 43.18 0)
+		(at 20.32 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9931,7 +11311,7 @@
 		(fields_autoplaced yes)
 		(uuid "f9814cfc-1085-4ac8-8948-f9de4d09bbde")
 		(property "Reference" "H3"
-			(at 67.31 41.91 0)
+			(at 22.86 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9942,7 +11322,7 @@
 			)
 		)
 		(property "Value" "MountingHole"
-			(at 67.31 44.45 0)
+			(at 22.86 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9953,7 +11333,7 @@
 			)
 		)
 		(property "Footprint" "MountingHole:MountingHole_2.2mm_M2"
-			(at 64.77 43.18 0)
+			(at 20.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9964,7 +11344,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 43.18 0)
+			(at 20.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9975,7 +11355,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 64.77 43.18 0)
+			(at 20.32 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
